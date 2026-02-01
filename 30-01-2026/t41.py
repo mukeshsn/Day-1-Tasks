@@ -1,0 +1,10 @@
+a=int(input())
+b=0
+c=1
+i=1
+while i<=a:
+    print(b,end=" ")
+    d=b+c
+    b=c
+    c=d
+    i=i+1
